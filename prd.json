@@ -1,0 +1,16 @@
+{
+  "name": "NeuralBoard",
+  "description": "AI-powered project command center — premium SaaS dashboard",
+  "stories": [
+    { "id": 1, "title": "Fixed sidebar with navigation", "status": "pending" },
+    { "id": 2, "title": "Metrics strip with 4 glass cards and sparklines", "status": "pending" },
+    { "id": 3, "title": "Kanban board with priority-coded task cards", "status": "pending" },
+    { "id": 4, "title": "Sprint burndown line chart", "status": "pending" },
+    { "id": 5, "title": "Active projects grid with progress bars", "status": "pending" },
+    { "id": 6, "title": "Team performance list with activity chart", "status": "pending" },
+    { "id": 7, "title": "AI Insights panel with gradient border", "status": "pending" },
+    { "id": 8, "title": "Automations grid with toggle cards", "status": "pending" },
+    { "id": 9, "title": "Staggered fade-in animations on all sections", "status": "pending" },
+    { "id": 10, "title": "Dark theme glass morphism throughout", "status": "pending" }
+  ]
+}
